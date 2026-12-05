@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>The Art of Possibility — Filippo Serci</title>
+    <meta name="description" content="Il portfolio di Filippo Serci, artista, designer e maker. Un’esperienza immersiva e una selezione di opere nate nel suo laboratorio in Sardegna." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Art of Possibility — Filippo Serci" />
+    <meta property="og:description" content="Il portfolio di Filippo Serci, artista, designer e maker. Scopri il suo laboratorio e le sue opere." />
+    <meta property="og:url" content="https://communikeyexperience.github.io/the-art-of-possibility/" />
+    <meta property="og:image" content="https://communikeyexperience.github.io/the-art-of-possibility/anteprima-condivisione.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <script type="module" crossorigin src="./assets/index-C802W0hA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-XNu_hYBq.css">
+  </head>
+  <body>
+    <main>
+    <!-- Immersive Z-axis journey (W01–W03). At the final W03 frame it becomes the first
+         full-screen section of the page and scrolls away natively (Y axis). -->
+    <div id="experience" role="region" aria-label="The Art of Possibility, esperienza immersiva" data-theme="image">
+      <div id="stage" aria-describedby="how-to">
+        <img id="ref-img" alt="Deserto dorato al tramonto con sfere scure sospese nel cielo; al centro una grande sfera sfaccettata attraversata da una frattura luminosa ambrata." decoding="async" />
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <div id="paper" aria-hidden="true"></div>
+        <!-- Editorial layer: semantic sections generated from web/src/content (separate from the scenes). -->
+        <div id="editorial"></div>
+      </div>
+
+      <nav class="chapters" aria-label="Capitoli">
+        <button type="button" id="chapters-toggle" aria-expanded="false" aria-controls="chapters-list">Capitoli</button>
+        <ol id="chapters-list" hidden></ol>
+      </nav>
+      <div class="discreet-nav">
+        <button type="button" id="skip">Salta l’intro</button>
+      </div>
+      <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+      <p id="how-to" class="sr-only">Usa la rotella, il trascinamento o i tasti freccia, Pagina giù e Spazio per avanzare; frecce su e Pagina su per tornare indietro; Home ed End per inizio e fine. Il menu Capitoli porta direttamente a ogni tappa.</p>
+      <p id="mode-label" class="mode-label" hidden></p>
+    </div>
+
+    <!-- Conventional editorial website (Y axis). First section only: it validates the transition. -->
+    <div id="site" class="site">
+      <section class="site-section" id="the-art-of-making" aria-labelledby="making-title">
+        <p class="site-kicker" lang="en">THE ART OF MAKING</p>
+        <h2 class="site-title" id="making-title">Qui le idee smettono di essere invisibili.</h2>
+        <p class="site-body">Incontrano la materia, il colore, la luce. Si confrontano con la resistenza dei materiali, con le possibilità della tecnologia e con la precisione delle mani.</p>
+        <p class="site-coda">Ogni nuova creazione mi mette davanti a qualcosa che devo comprendere, approfondire, imparare.</p>
+      </section>
+
+      <!-- Chapter 01 — The Creative Mind (Editorial Experience, Phase 01). Three connected
+           compositions: A the statement · B the artist · C the manifesto. -->
+      <article class="chapter" id="the-creative-mind" aria-labelledby="cm-title">
+        <section class="ch-statement">
+          <p class="ch-label" data-reveal><span class="ch-num">01</span><span class="ch-slash" aria-hidden="true">/</span><span lang="en">THE CREATIVE MIND</span></p>
+          <h2 class="ch-headline" id="cm-title">
+            <span class="hl hl-1 w-light" data-reveal style="--i: 0">La mia creatività</span>
+            <span class="hl hl-2 w-bold" data-reveal style="--i: 1">non appartiene</span>
+            <span class="hl hl-3 w-light" data-reveal style="--i: 2">a una sola</span>
+            <span class="hl hl-4 w-medium" data-reveal style="--i: 3">disciplina.</span>
+          </h2>
+        </section>
+
+        <section class="ch-artist" aria-label="L’artista">
+          <figure class="ch-portrait" data-reveal="image">
+            <img class="ch-portrait-image" width="960" height="1200" loading="lazy" decoding="async" alt="Filippo Serci in piedi nel suo laboratorio" />
+            <figcaption class="ch-caption"><span class="ch-num">01.1</span> Filippo Serci nel suo laboratorio</figcaption>
+          </figure>
+          <div class="ch-text">
+            <p class="ch-lead" data-reveal>Non ho mai sentito il bisogno di definire la mia creatività attraverso un’unica forma espressiva.</p>
+            <p data-reveal>Mi interessa ciò che può nascere quando idee, materiali, tecniche e linguaggi apparentemente distanti iniziano a dialogare tra loro.</p>
+            <p data-reveal>L’arte, il design, la tecnologia e la sperimentazione sono strumenti attraverso i quali esploro le possibilità della mia immaginazione.</p>
+            <p data-reveal>Ogni progetto rappresenta l’occasione per imparare qualcosa che ancora non conosco, mettere in discussione ciò che conosco già e dare forma a qualcosa che prima esisteva soltanto nella mia mente.</p>
+          </div>
+        </section>
+
+        <section class="ch-manifesto" aria-label="Manifesto">
+          <p class="ch-manifesto-label" data-reveal><span class="ch-num">01.2</span> Manifesto</p>
+          <blockquote class="ch-quote">
+            <p class="mq-1" data-reveal style="--i: 0">Non cerco una specializzazione che definisca ciò che sono.</p>
+            <p class="mq-2" data-reveal style="--i: 1">Cerco nuove possibilità per esprimere <strong>ciò che immagino.</strong></p>
+          </blockquote>
+          <p class="ch-signature" lang="en" data-reveal>ARTIST. DESIGNER. MAKER.</p>
+        </section>
+      </article>
+    </div>
+    </main>
+    <noscript><p class="noscript">Questa esperienza richiede JavaScript. ENTER THE MIND OF FILIPPO SERCI — THE ART OF POSSIBILITY.</p></noscript>
+  </body>
+</html>
